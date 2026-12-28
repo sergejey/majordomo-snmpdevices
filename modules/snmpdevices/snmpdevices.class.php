@@ -26,6 +26,16 @@ function __construct() {
   $this->checkInstalled();
 }
 /**
+* Localized module text with English fallback
+*
+* @access public
+*/
+function t($key, $default = '') {
+  $name = 'LANG_' . $key;
+  return defined($name) ? constant($name) : $default;
+}
+
+/**
 * saveParams
 *
 * Saving module parameters
