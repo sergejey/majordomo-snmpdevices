@@ -51,7 +51,7 @@
 [#MIB_FILE#] <a href="<#ROOTHTML#>./cms/snmpdevices/[#MIB_FILE#]">Download</a>
 <input type="checkbox" name="delete_mib_file" value="1"> delete file
 [#endif MIB_FILE#]
-Upload oid-lib file: <input type="file" name="mib_file">
+<#LANG_SNMP_UPLOAD_OID_LIB#>: <input type="file" name="mib_file">
 </div>
 </div>
 #-->
@@ -59,7 +59,7 @@ Upload oid-lib file: <input type="file" name="mib_file">
 <!--#
 <div class="form-group">
  <div class="controls">
- <a href="?data_source=<#DATA_SOURCE#>" class="btn span2">Scan</a>
+ <a href="?data_source=<#DATA_SOURCE#>" class="btn span2"><#LANG_SNMP_SCAN#></a>
  </div>
 </div>
 #-->
@@ -139,7 +139,7 @@ Upload oid-lib file: <input type="file" name="mib_file">
 <!--#
 <div class="form-group">
  <label class="control-label"[#if ERR_SCRIPT_ID#] style="color:red;font-weight:bold"[#endif#]>
- SCRIPT_ID:
+ <#LANG_SNMP_SCRIPT_ID#>:
  </label>
 <div class="controls">
  <select name="script_id" class="input">

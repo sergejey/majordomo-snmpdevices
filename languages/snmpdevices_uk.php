@@ -9,6 +9,11 @@ $dictionary = array(
 	'SNMP_TYPE_COUNTER' => 'Лічильник',
 	'SNMP_NO_DEVICES' => 'Пристрої не додано.',
 	'SNMP_COPY_SUFFIX' => 'копія',
+	'SNMP_UPLOAD_OID_LIB' => 'Завантажити файл oid-lib',
+	'SNMP_SCAN' => 'Сканувати',
+	'SNMP_SCRIPT_ID' => 'ID скрипту',
+	'SNMP_LOG_CYCLE_START' => 'запущено',
+	'SNMP_LOG_CYCLE_CLOSED' => 'Неочікуване завершення циклу: %s',
 );
 
 foreach ($dictionary as $key => $value) {
