@@ -12,7 +12,7 @@ if ($this->mode == 'copy') {
     //copy record
     $rec2 = $rec;
     unset($rec2['ID']);
-    $rec2['TITLE'] .= ' (copy)';
+    $rec2['TITLE'] .= ' (' . $this->t('SNMP_COPY_SUFFIX', 'copy') . ')';
     $rec2['ID'] = SQLInsert('snmpdevices', $rec2);
     //copy properties
     $properties = SQLSelect("SELECT * FROM snmpproperties WHERE DEVICE_ID='" . $rec['ID'] . "'");

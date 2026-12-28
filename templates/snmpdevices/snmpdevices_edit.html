@@ -30,14 +30,14 @@
 
 <div class="form-group">
  <label class="control-label"[#if ERR_READ_COMMUNITY#] style="color:red;font-weight:bold"[#endif#]>
- Read Community:
+ <#LANG_SNMP_READ_COMMUNITY#>:
  </label>
  <div class="controls"><input type="text" name="read_community" value="[#READ_COMMUNITY#]" class="input form-control"></div>
 </div>
 
 <div class="form-group">
  <label class="control-label"[#if ERR_WRITE_COMMUNITY#] style="color:red;font-weight:bold"[#endif#]>
- Write Community:
+ <#LANG_SNMP_WRITE_COMMUNITY#>:
  </label>
  <div class="controls"><input type="text" name="write_community" value="[#WRITE_COMMUNITY#]" class="input form-control"></div>
 </div>
@@ -51,7 +51,7 @@
 [#MIB_FILE#] <a href="<#ROOTHTML#>./cms/snmpdevices/[#MIB_FILE#]">Download</a>
 <input type="checkbox" name="delete_mib_file" value="1"> delete file
 [#endif MIB_FILE#]
-Upload oid-lib file: <input type="file" name="mib_file">
+<#LANG_SNMP_UPLOAD_OID_LIB#>: <input type="file" name="mib_file">
 </div>
 </div>
 #-->
@@ -59,7 +59,7 @@ Upload oid-lib file: <input type="file" name="mib_file">
 <!--#
 <div class="form-group">
  <div class="controls">
- <a href="?data_source=<#DATA_SOURCE#>" class="btn span2">Scan</a>
+ <a href="?data_source=<#DATA_SOURCE#>" class="btn span2"><#LANG_SNMP_SCAN#></a>
  </div>
 </div>
 #-->
@@ -90,10 +90,10 @@ Upload oid-lib file: <input type="file" name="mib_file">
    <td >
    <div class="col-lg-1">
    <select name="type_[#ID#]" class="form-control">
-    <option value="int"[#if TYPE="int"#] selected[#endif#]>Integer
-    <option value="uint"[#if TYPE="uint"#] selected[#endif#]>Integer (unsigned)
-    <option value="string"[#if TYPE="string"#] selected[#endif#]>String
-    <option value="counter"[#if TYPE="counter"#] selected[#endif#]>Counter
+    <option value="int"[#if TYPE="int"#] selected[#endif#]><#LANG_SNMP_TYPE_INTEGER#>
+    <option value="uint"[#if TYPE="uint"#] selected[#endif#]><#LANG_SNMP_TYPE_UINT#>
+    <option value="string"[#if TYPE="string"#] selected[#endif#]><#LANG_SNMP_TYPE_STRING#>
+    <option value="counter"[#if TYPE="counter"#] selected[#endif#]><#LANG_SNMP_TYPE_COUNTER#>
     <option value="oid"[#if TYPE="oid"#] selected[#endif#]>OID
     <option value="ip"[#if TYPE="ip"#] selected[#endif#]>IP
    </select>
@@ -115,10 +115,10 @@ Upload oid-lib file: <input type="file" name="mib_file">
    <td >
   <div class="form-group col-lg-12">
    <select name="type_new"  class="form-control">
-    <option value="int">Integer
-    <option value="uint">Integer (unsigned)
-    <option value="string">String
-    <option value="counter">Counter
+    <option value="int"><#LANG_SNMP_TYPE_INTEGER#>
+    <option value="uint"><#LANG_SNMP_TYPE_UINT#>
+    <option value="string"><#LANG_SNMP_TYPE_STRING#>
+    <option value="counter"><#LANG_SNMP_TYPE_COUNTER#>
     <option value="oid">OID
     <option value="ip">IP
    </select>
@@ -139,7 +139,7 @@ Upload oid-lib file: <input type="file" name="mib_file">
 <!--#
 <div class="form-group">
  <label class="control-label"[#if ERR_SCRIPT_ID#] style="color:red;font-weight:bold"[#endif#]>
- SCRIPT_ID:
+ <#LANG_SNMP_SCRIPT_ID#>:
  </label>
 <div class="controls">
  <select name="script_id" class="input">
